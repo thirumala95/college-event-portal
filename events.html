@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>College Events</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>College Events</h1>
+
+        <h3 id="welcomeUser"></h3>
+
+        <button class="btn"
+                onclick="logout()">
+            Logout
+        </button>
+
+        <button class="btn"
+                onclick="toggleDarkMode()">
+            🌙 Dark Mode
+        </button>
+
+        <br><br>
+
+        <p class="subtitle">
+
+            Register for upcoming college events
+
+        </p>
+
+        <input
+            type="text"
+
+            id="searchBox"
+
+            placeholder="Search Event"
+
+            onkeyup="searchEvents()">
+
+        <br><br>
+
+        <div class="event-card">
+
+            <h2>Hackathon 2026</h2>
+
+            <div class="event-info">
+
+                📅 20 July 2026
+
+            </div>
+
+            <div class="event-info">
+
+                📍 Seminar Hall
+
+            </div>
+
+            <p>
+
+                Coding Competition
+
+            </p>
+
+            <button
+                class="btn"
+
+                onclick="registerEvent('Hackathon 2026')">
+
+                Register
+
+            </button>
+
+        </div>
+
+        <div class="event-card">
+
+            <h2>AI Workshop</h2>
+
+            <div class="event-info">
+
+                📅 25 July 2026
+
+            </div>
+
+            <div class="event-info">
+
+                📍 Computer Lab
+
+            </div>
+
+            <p>
+
+                Hands-on AI Training
+
+            </p>
+
+            <button
+                class="btn"
+
+                onclick="registerEvent('AI Workshop')">
+
+                Register
+
+            </button>
+
+        </div>
+
+        <div class="event-card">
+
+            <h2>Sports Fest</h2>
+
+            <div class="event-info">
+
+                📅 30 July 2026
+
+            </div>
+
+            <div class="event-info">
+
+                📍 College Ground
+
+            </div>
+
+            <p>
+
+                College Sports Event
+
+            </p>
+
+            <button
+                class="btn"
+
+                onclick="registerEvent('Sports Fest')">
+
+                Register
+
+            </button>
+
+        </div>
+
+        <br>
+
+        <a href="myevents.html">
+
+            <button class="btn">
+
+                View My Events
+
+            </button>
+
+        </a>
+
+        <br><br>
+
+        <a href="profile.html">
+
+            <button class="btn">
+
+                My Profile
+
+            </button>
+
+        </a>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
+
